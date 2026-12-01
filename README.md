@@ -6,7 +6,6 @@
 
 ### 👨‍💻 About Me
 
-- 👤 **19 years old**
 - 🏫 Studying **Applied Computer Science in Industrial Engineering** at UPB (Politehnica University of Bucharest).
 - 📐 Passionate about **3D Design & Modeling** (Autodesk Inventor, Fusion 360, AutoCAD, Blender).
 - 🖨️ Active in **3D Printing** (Bambu Lab A1) — printing practical everyday items, custom organizer mounts, and functional parts.
